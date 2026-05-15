@@ -51,7 +51,7 @@ If you use this code or data, please cite the following paper:
 ```bibtex
 @article{limnonectes2024,
 	title={Deep Neural Network Identification of Limnonectes Species and New Class Detection Using Image Data},
-	journal={ Journal of Agricultural, Biological and Environmental Statistics},
+	journal={Journal of Agricultural, Biological and Environmental Statistics},
 	year={2024},
 	doi={10.1007/s13253-023-00592-9},
 	url={https://link.springer.com/article/10.1007/s13253-023-00592-9}
